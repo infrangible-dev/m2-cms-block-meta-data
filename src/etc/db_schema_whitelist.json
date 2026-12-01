@@ -1,0 +1,9 @@
+{
+    "cms_block": {
+        "column": {
+            "meta_title": true,
+            "meta_keywords": true,
+            "meta_description": true
+        }
+    }
+}

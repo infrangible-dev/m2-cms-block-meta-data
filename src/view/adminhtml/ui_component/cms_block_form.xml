@@ -2,11 +2,11 @@
 
 <!--
  * @author      Andreas Knollmann
- * @copyright   Copyright (c) 2014-2024 Softwareentwicklung Andreas Knollmann
+ * @copyright   Copyright (c) 2014-2026 Softwareentwicklung Andreas Knollmann
  * @license     http://www.opensource.org/licenses/mit-license.php MIT
 -->
 <form xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Ui:etc/ui_configuration.xsd">
-    <fieldset name="search_engine_optimisation" sortOrder="20">
+    <fieldset name="search_engine_optimization" sortOrder="20">
         <settings>
             <collapsible>true</collapsible>
             <label translate="true">Search Engine Optimization</label>
@@ -15,7 +15,7 @@
         <field name="meta_title" formElement="input">
             <argument name="data" xsi:type="array">
                 <item name="config" xsi:type="array">
-                    <item name="source" xsi:type="string">page</item>
+                    <item name="source" xsi:type="string">block</item>
                 </item>
             </argument>
             <settings>
@@ -27,7 +27,7 @@
         <field name="meta_keywords" formElement="textarea">
             <argument name="data" xsi:type="array">
                 <item name="config" xsi:type="array">
-                    <item name="source" xsi:type="string">page</item>
+                    <item name="source" xsi:type="string">block</item>
                 </item>
             </argument>
             <settings>
@@ -39,7 +39,7 @@
         <field name="meta_description" formElement="textarea">
             <argument name="data" xsi:type="array">
                 <item name="config" xsi:type="array">
-                    <item name="source" xsi:type="string">page</item>
+                    <item name="source" xsi:type="string">block</item>
                 </item>
             </argument>
             <settings>

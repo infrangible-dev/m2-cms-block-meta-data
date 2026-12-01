@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+
+<!--
+ * @author      Andreas Knollmann
+ * @copyright   Copyright (c) 2014-2026 Softwareentwicklung Andreas Knollmann
+ * @license     http://www.opensource.org/licenses/mit-license.php MIT
+-->
+<schema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Setup/Declaration/Schema/etc/schema.xsd">
+    <table name="cms_block">
+        <column xsi:type="varchar" name="meta_title" length="255" nullable="true" comment="Block Meta Title"/>
+        <column xsi:type="text" name="meta_keywords" nullable="true" comment="Block Meta Keywords"/>
+        <column xsi:type="text" name="meta_description" nullable="true" comment="Block Meta Description"/>
+    </table>
+</schema>

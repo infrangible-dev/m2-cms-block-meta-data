@@ -2,7 +2,7 @@
     "name": "infrangible/m2-cms-block-meta-data",
     "description": "Adds meta title, meta keywords and meta description fields to CMS blocks and applies them to the page on which the block is shown as a widget.",
     "type": "magento2-module",
-    "version": "1.0.1",
+    "version": "2.0.0",
     "license": "MIT",
     "keywords": [
         "Magento",
@@ -14,7 +14,7 @@
         "meta title from widgets",
         "CMS block SEO fields"
     ],
-    "homepage": "https://github.com/infrangible-dev/m2-cms-block-meta-data",
+    "homepage": "https://www.infrangible.dev/modules/cms-block-meta-data",
     "authors": [
         {
             "name": "Andreas Knollmann",
@@ -24,9 +24,16 @@
         }
     ],
     "require": {
-        "php": ">=7.1",
-        "magento/framework": "~102.0.0|~103.0.0",
-        "infrangible/m2-foundation": "~2.2.0"
+        "php": ">=8.1",
+        "fewedev/base": "~2.4.3",
+        "infrangible/m2-foundation": "~3.0.2",
+        "magento/framework": "~103.0.6",
+        "magento/module-cms": "~104.0.6",
+        "magento/module-store": "~101.1.6",
+        "magento/module-theme": "~101.1.6"
+    },
+    "require-dev": {
+        "infrangible/phpstan-magento": "~1.2.0"
     },
     "autoload": {
         "files": [
